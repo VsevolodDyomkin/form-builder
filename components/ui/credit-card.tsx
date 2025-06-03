@@ -103,7 +103,7 @@ const CreditCard = React.forwardRef<HTMLDivElement, CreditCardProps>(
             transition={{ duration: 0.6, ease: 'easeInOut' }}
             style={{ transformStyle: 'preserve-3d' }}
           >
-            <Card className="absolute inset-0 w-full h-full bg-gradient-to-br from-blue-600 via-purple-600 to-blue-800 text-white p-6 flex flex-col justify-between backface-hidden">
+            <Card className="absolute inset-0 w-full h-full bg-slate-800 border-slate-700 text-white p-6 flex flex-col justify-between backface-hidden">
               <div className="flex justify-between items-start">
                 <div className="w-12 h-8 bg-yellow-400 rounded"></div>
                 <CreditCardIcon className="w-8 h-8 opacity-80" />
@@ -134,7 +134,7 @@ const CreditCard = React.forwardRef<HTMLDivElement, CreditCardProps>(
               </div>
             </Card>
 
-            <Card className="absolute inset-0 w-full h-full bg-gradient-to-br from-gray-700 to-gray-900 text-white p-6 flex flex-col justify-between backface-hidden rotate-y-180">
+            <Card className="absolute inset-0 w-full h-full bg-slate-700 border-slate-600 text-white p-6 flex flex-col justify-between backface-hidden rotate-y-180">
               <div className="w-full h-12 bg-black mt-4"></div>
               
               <div className="flex justify-end items-center space-x-4">
